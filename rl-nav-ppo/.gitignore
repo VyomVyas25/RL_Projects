@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# ignore training runs except the committed pretrained example
+runs/*
+!runs/example_3obstacles/
